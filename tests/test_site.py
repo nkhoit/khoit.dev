@@ -109,7 +109,7 @@ class SiteTests(unittest.TestCase):
         self.assertEqual({n["attrs"]["href"] for n in home.tags("a")}, {
             "mailto:hello@khoit.dev", "https://github.com/nkhoit",
             "https://www.linkedin.com/in/nktran/", "/resume/",
-            "https://lolchess.gg/profile/na/Nile-Fish/set18", "/blog/",
+            "https://lolchess.gg/profile/na/Nile-Fish/set18", "/blog/", "https://games.khoit.dev/",
         })
 
     def test_portrait_caption_identifies_shiro_and_water_taxi(self):
